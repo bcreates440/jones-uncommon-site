@@ -204,6 +204,14 @@ Same rules as every site built on this stack:
   "mock local business") are placeholders; not built yet.
 - **Brand pass** — swap the inherited WWCA color palette in
   `css/styles.css` for Jones Uncommon's own, if there is one.
+- **AI services page** — decided 2026-11-26 (D1 in
+  `Workspaces\ai-setup-service\2026-11-25-plan.md`): the AI setup service
+  (training hour, setup, custom builds incl. lead-finding, retainer) is sold
+  under the Jones Uncommon name. Add one page for it once prices are set
+  (D6 in that plan). If the tagline changes to cover both services (idea:
+  "Websites and AI tools you own"), check it against
+  `ops/design/client-agreement.md` first: on the monthly plan the site stays
+  on our accounts, so "you own" is only fully true after the clean-cut.
 
 ---
 

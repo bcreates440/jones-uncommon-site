@@ -3,7 +3,9 @@
 Read `RUNBOOK.md` first — it has the full picture (status, URLs, accounts,
 file map, what will bite you, pending tasks).
 
-Before every push: run `ruby check.rb`. It must say `ALL CHECKS PASSED`.
+Before every push: run `bundle exec jekyll build`, then `ruby check.rb`. It
+must say `ALL CHECKS PASSED`. Build first: without a fresh `_site/` folder the
+built-page checks are skipped and it still passes.
 It exists because the website editor (Sveltia CMS) rewrites a whole page from
 `admin/config.yml`'s field list every time it saves — add a field to a
 template by hand without adding it there too, and the next editor save
