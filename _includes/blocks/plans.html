@@ -1,0 +1,38 @@
+{%- comment -%}
+  A ruled plan list. Each plan is one row: name, a large line (what it is for,
+  or a price), then every term beside it.
+{%- endcomment -%}
+{%- assign b = include.b -%}
+  <section class="band-{{ b.band | default: 'paper' }}"{% if b.id %} id="{{ b.id }}"{% endif %}>
+    <div class="wrap">
+      {%- if b.heading %}
+      <h2>{{ b.heading }}</h2>
+      {%- endif %}
+      {%- if b.lede %}
+      <p class="plans-intro">{% include md.html text=b.lede inline=true %}</p>
+      {%- endif %}
+      <ul class="plan-list">
+        {%- for plan in b.plans %}
+        <li class="plan">
+          <h3>{{ plan.name }}</h3>
+          <div>
+            {%- if plan.pitch %}
+            <p class="plan-pitch">{{ plan.pitch }}</p>
+            {%- endif %}
+            {%- if plan.price %}
+            <p class="plan-price">{{ plan.price }}</p>
+            {%- endif %}
+            {%- if plan.alt %}
+            <p class="plan-alt">{{ plan.alt }}</p>
+            {%- endif %}
+          </div>
+          <div class="plan-terms">{% include md.html text=plan.terms %}</div>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- if b.callout %}
+      <div class="note">{% include md.html text=b.callout %}</div>
+      {%- endif %}
+      {%- include blocks/buttons.html buttons=b.buttons %}
+    </div>
+  </section>

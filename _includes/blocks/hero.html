@@ -1,26 +1,60 @@
 {%- comment -%}
-  The big banner at the top of a page. The background is drawn from :root
-  tokens, not a photograph.
-
-  The event countdown that used to hang off this block was removed 2026-09-20:
-  the include it called was never carried over from wwca-site, so the whole
-  path was dead. The working version lives in wwca-site/_includes/countdown.html
-  and needs show_start + show_days in _data/site.yml to be ported properly.
+  The cover at the top of a page. With an image it is a magazine spread: the
+  headline across the top, the new screenshot on a colour field with the
+  "before" picture laid over it, and the call and offer in a side column.
+  Without an image it is a flat field of colour with the same words.
 {%- endcomment -%}
 {%- assign b = include.b -%}
-  <div class="hero">
+  <div class="cover{% unless b.image %} plain{% endunless %}">
     <div class="wrap">
+      <h1>{% if b.lead %}<span class="h1-a">{{ b.lead }}</span> {% endif %}<span class="h1-b">{% include md.html text=b.heading inline=true %}</span></h1>
+      {%- if b.image %}
+      <div class="cover-grid">
+        <figure class="cover-show">
+          <div class="cover-frame">
+          <img class="cover-after" src="{{ b.image }}" {% if b.image_width %}width="{{ b.image_width }}" height="{{ b.image_height }}" {% endif %}fetchpriority="high" alt="{{ b.image_alt }}">
+          {%- if b.inset_image %}
+          <figure class="cover-before">
+            <figcaption>{{ b.inset_label | default: 'Before' }}</figcaption>
+            <img src="{{ b.inset_image }}" {% if b.inset_width %}width="{{ b.inset_width }}" height="{{ b.inset_height }}" {% endif %}alt="{{ b.inset_alt }}">
+          </figure>
+          {%- endif %}
+          </div>
+          {%- if b.image_caption %}
+          {%- capture cap %}{% include md.html text=b.image_caption %}{% endcapture %}
+          <p class="cover-caption">{{ cap | remove: '<p>' | remove: '</p>' | strip }}</p>
+          {%- endif %}
+        </figure>
+        <div class="cover-side">
+          {%- if b.subheading %}
+          <p class="cover-promise">{% include md.html text=b.subheading inline=true %}</p>
+          {%- endif %}
+          {%- include blocks/buttons.html buttons=b.buttons %}
+          {%- if b.offer_figure %}
+          <div class="offer">
+            <p class="offer-figure">{{ b.offer_figure }}</p>
+            <p class="offer-terms">{% include md.html text=b.offer_terms inline=true %}</p>
+          </div>
+          {%- endif %}
+          {%- if b.note %}
+          <p class="btn-note">{% include md.html text=b.note inline=true %}</p>
+          {%- endif %}
+        </div>
+      </div>
+      {%- else %}
       {%- if b.badge %}
-      <p class="datebadge">{% include md.html text=b.badge inline=true %}</p>
+      <p class="cover-badge">{{ b.badge }}</p>
       {%- endif %}
-      <h1>{% include md.html text=b.heading inline=true %}</h1>
       {%- if b.subheading %}
-      <p class="hero-sub">{% include md.html text=b.subheading inline=true %}</p>
+      <p class="cover-sub">{% include md.html text=b.subheading inline=true %}</p>
       {%- endif %}
-      {% include md.html text=b.intro %}
-      {%- include blocks/buttons.html buttons=b.buttons center=true %}
+      {%- if b.intro %}
+      <div class="cover-intro">{% include md.html text=b.intro %}</div>
+      {%- endif %}
+      {%- include blocks/buttons.html buttons=b.buttons %}
       {%- if b.note %}
       <p class="btn-note">{% include md.html text=b.note inline=true %}</p>
+      {%- endif %}
       {%- endif %}
     </div>
   </div>

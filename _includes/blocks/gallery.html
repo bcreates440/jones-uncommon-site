@@ -7,15 +7,9 @@
     <div class="wrap">
       {%- if b.center %}
       <div class="center" style="margin-bottom:{{ b.heading_gap | default: '2rem' }}">
-        {%- if b.eyebrow %}
-        <p class="eyebrow">{{ b.eyebrow }}</p>
-        {%- endif %}
         <h2>{{ b.heading }}</h2>
       </div>
       {%- else %}
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       <h2>{{ b.heading }}</h2>
       {%- endif %}
       <div class="gallery">

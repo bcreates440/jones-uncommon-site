@@ -8,17 +8,13 @@
 # The address the finished website lives at. Used to build the canonical and
 # social-sharing tags that search engines read.
 #
-# IMPORTANT: leave this pointing at the real domain even while the site is
-# still being previewed at its <name>.<account>.workers.dev address. It tells
-# Google that the real domain is the real address, which is what stops the
-# preview copy competing with the real site in search results.
-# TODO: set to jonesuncommon.com once the domain is registered and pointed;
-# leave as the workers.dev URL until then.
-url: "https://jones-uncommon-site.bcreates440.workers.dev"
+# Leave this on the real domain. It tells search engines which address is the
+# real one, so the workers.dev copy does not compete with it.
+url: "https://jonesuncommon.com"
 baseurl: ""
 
 title: "Jones Uncommon"
-description: "Simple, affordable websites you own — built fast, hosted free, no lock-in."
+description: "Websites for Utah County shops, built and looked after locally."
 
 # Every page lives in _content/. They come out as /index.html, /about.html and
 # so on, because each file states its own permalink.
@@ -41,6 +37,11 @@ exclude:
   - RUNBOOK.md
   - README-EDITING.md
   - CLAUDE.md
+  - PRODUCT.md
+  - DESIGN.md
+  - refs
+  - .impeccable
+  - images/*.json
 
 # Keep the built output tidy and predictable.
 sass:

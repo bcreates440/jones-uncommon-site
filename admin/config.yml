@@ -31,8 +31,8 @@ media_folder: "images"
 public_folder: "images"
 
 # TODO: set both of these to jonesuncommon.com once the domain is pointed.
-site_url: https://jones-uncommon-site.bcreates440.workers.dev
-display_url: https://jones-uncommon-site.bcreates440.workers.dev
+site_url: https://jonesuncommon.com
+display_url: https://jonesuncommon.com
 # Relative, so the sign-in screen shows the logo even before the domain
 # is pointed at this site.
 logo_url: ../images/logo.png
@@ -116,6 +116,13 @@ collections:
           Off by default in this template - there's no _includes/jsonld/ yet.
           Turn on once you've added a matching file there for this page's slug.
 
+      - label: "Demo colour theme"
+        name: "theme"
+        widget: "select"
+        required: false
+        options: ["business", "club", "event"]
+        hint: "Only for the demo pages, so each keeps its own colours. Leave blank everywhere else."
+
       # ---- the page itself ------------------------------------------------
       - label: "Sections"
         name: "blocks"
@@ -130,7 +137,8 @@ collections:
             widget: "object"
             summary: "Hero - {{fields.heading}}"
             fields:
-              - { label: "Date badge", name: "badge", widget: "string", required: false }
+              - { label: "Date or place line", name: "badge", widget: "string", required: false }
+              - { label: "Script line above the heading", name: "lead", widget: "string", required: false }
               - { label: "Main heading", name: "heading", widget: "string",
                   hint: "Use <br> where you want the line to break." }
               - { label: "Sub-heading", name: "subheading", widget: "string", required: false }
@@ -154,6 +162,20 @@ collections:
                     default: "primary"
                     options: ["primary", "navy", "ghost", "outline"]
               - { label: "Small note under the buttons", name: "note", widget: "text", required: false }
+              - { label: "Screenshot beside the buttons", name: "image", widget: "image", required: false, media_library: { config: { multiple: false } } }
+              - { label: "Screenshot description", name: "image_alt", widget: "string", required: false,
+                  hint: "Describe what is in the picture." }
+              - { label: "Screenshot width in pixels", name: "image_width", widget: "number", required: false, value_type: "int" }
+              - { label: "Screenshot height in pixels", name: "image_height", widget: "number", required: false, value_type: "int" }
+              - { label: "Line under the screenshot", name: "image_caption", widget: "string", required: false }
+              - { label: "Small second screenshot", name: "inset_image", widget: "image", required: false, media_library: { config: { multiple: false } } }
+              - { label: "Second screenshot description", name: "inset_alt", widget: "string", required: false }
+              - { label: "Second screenshot width in pixels", name: "inset_width", widget: "number", required: false, value_type: "int" }
+              - { label: "Second screenshot height in pixels", name: "inset_height", widget: "number", required: false, value_type: "int" }
+              - { label: "Second screenshot tag", name: "inset_label", widget: "string", required: false, default: "Before" }
+              - { label: "Offer in large type", name: "offer_figure", widget: "string", required: false }
+              - { label: "Offer terms", name: "offer_terms", widget: "string", required: false,
+                  hint: "The full terms of the offer. It sits right beside the large figure." }
 
           # -------------------------------------------------- pagehead -----
           - label: "Page heading"
@@ -161,11 +183,6 @@ collections:
             widget: "object"
             summary: "Page heading - {{fields.heading}}"
             fields:
-              - &eyebrow
-                label: "Small label above the heading"
-                name: "eyebrow"
-                widget: "string"
-                required: false
               - { label: "Heading", name: "heading", widget: "string" }
               - { label: "Opening paragraph", name: "intro", widget: "markdown", modes: ["raw"] }
               - *buttons
@@ -176,6 +193,7 @@ collections:
             widget: "object"
             summary: "Writing - {{fields.heading}}"
             fields:
+              - { label: "Anchor name (for links to this section)", name: "id", widget: "string", required: false }
               - &band
                 label: "Background colour"
                 name: "band"
@@ -191,7 +209,6 @@ collections:
               - { label: "Feature treatment (accent rule, larger opening line)", name: "feature",
                   widget: "boolean", required: false, default: false }
               - &center { label: "Centre the heading", name: "center", widget: "boolean", required: false, default: false }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string", required: false }
               - { label: "Stand-first (larger first line)", name: "lede", widget: "text", required: false }
               - &body
@@ -225,7 +242,7 @@ collections:
                   - { label: "Card text", name: "body", widget: "markdown", modes: ["raw"] }
               - { label: "Cards across", name: "cards_columns", widget: "select", required: false, default: "g2", options: ["g2", "g3"] }
               - &cards_style { label: "Card grid spacing (advanced)", name: "cards_style", widget: "string", required: false }
-              - { label: "Red edge on the cards", name: "cards_accent", widget: "boolean", required: false, default: false }
+              - { label: "Highlight the cards", name: "cards_accent", widget: "boolean", required: false, default: false }
               - &callout { label: "Boxed note", name: "callout", widget: "markdown", required: false, modes: ["raw"] }
               - &callout_style
                 label: "Boxed note style"
@@ -253,10 +270,10 @@ collections:
                 required: false
                 hint: "Lets a button jump straight here, e.g. #services"
               - *center
-              - &columns { label: "Cards across", name: "columns", widget: "select", required: false, default: "g3", options: ["g2", "g3"] }
-              - { label: "Red edge on the cards", name: "accent", widget: "boolean", required: false, default: true }
-              - *eyebrow
+              - &columns { label: "Cards across", name: "columns", widget: "select", required: false, default: "g3", options: ["g2", "g3", "lead-grid"] }
+              - { label: "Highlight the cards", name: "accent", widget: "boolean", required: false, default: true }
               - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Line under the heading", name: "lede", widget: "text", required: false }
               - label: "Cards"
                 name: "cards"
                 widget: "list"
@@ -270,7 +287,7 @@ collections:
                     required: false
                     options: ["", "send", "clock", "key", "shield", "tag", "person", "search", "chat", "check"]
                     hint: "A small line drawing above the heading. Leave blank for none."
-                  - { label: "Red edge (overrides the setting above)", name: "accent", widget: "boolean", required: false }
+                  - { label: "Highlight this card (overrides the setting above)", name: "accent", widget: "boolean", required: false }
                   - { label: "Note to future editors", name: "comment", widget: "text", required: false,
                       hint: "Not shown on the page. It appears only in the page's underlying code." }
                   - { label: "Photograph", name: "image", widget: "image", required: false, media_library: { config: { multiple: false } } }
@@ -305,7 +322,6 @@ collections:
               - { label: "Photograph on the left", name: "image_first", widget: "boolean", required: false, default: false }
               - { label: "Nested layout (advanced)", name: "nested", widget: "boolean", required: false, default: false,
                   hint: "Leave off unless you are copying a section that already had it on." }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - { label: "Stand-first (larger first line)", name: "lede", widget: "text", required: false }
               - *body
@@ -332,7 +348,6 @@ collections:
             fields:
               - *band
               - *narrow
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - *body
               - { label: "Table caption", name: "caption", widget: "text",
@@ -365,7 +380,6 @@ collections:
               - *anchor_id
               - *center
               - { label: "Gap under the heading (advanced)", name: "heading_gap", widget: "string", required: false }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - label: "Photographs"
                 name: "photos"
@@ -394,7 +408,6 @@ collections:
               - *band
               - *anchor_id
               - { label: "Gap under the heading (advanced)", name: "heading_gap", widget: "string", required: false }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - label: "Photographs"
                 name: "photos"
@@ -418,7 +431,6 @@ collections:
               - *band
               - *anchor_id
               - { label: "Gap under the heading (advanced)", name: "heading_gap", widget: "string", required: false }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - label: "Photographs"
                 name: "photos"
@@ -442,7 +454,6 @@ collections:
               - *band
               - *center
               - { label: "How many across", name: "columns", widget: "number", required: false, value_type: "int" }
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string" }
               - label: "Which list of people"
                 name: "source"
@@ -462,7 +473,6 @@ collections:
             summary: "Numbers - {{fields.heading}}"
             fields:
               - *band
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string", required: false }
               - label: "Numbers"
                 name: "stats"
@@ -483,6 +493,75 @@ collections:
               - *band
               - { label: "Heading", name: "heading", widget: "string" }
               - { label: "Supporting line", name: "lede", widget: "text", required: false }
+              - *buttons
+
+          # ----------------------------------------------------- plans -----
+          - label: "Price list"
+            name: "plans"
+            widget: "object"
+            summary: "Price list - {{fields.heading}}"
+            fields:
+              - *band
+              - *anchor_id
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Opening line", name: "lede", widget: "text", required: false }
+              - label: "Plans"
+                name: "plans"
+                widget: "list"
+                collapsed: true
+                summary: "{{fields.name}}"
+                fields:
+                  - { label: "Plan name", name: "name", widget: "string" }
+                  - { label: "Large line", name: "pitch", widget: "string", required: false }
+                  - { label: "Price (leave empty to keep prices off the site)", name: "price", widget: "string", required: false }
+                  - { label: "Other way to pay", name: "alt", widget: "string", required: false }
+                  - { label: "Terms and what is included", name: "terms", widget: "markdown", modes: ["raw"] }
+              - *callout
+              - *buttons
+
+          # ----------------------------------------------------- steps -----
+          - label: "Numbered steps"
+            name: "steps"
+            widget: "object"
+            summary: "Steps - {{fields.heading}}"
+            fields:
+              - *band
+              - *anchor_id
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - label: "Steps"
+                name: "steps"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Step name", name: "title", widget: "string" }
+                  - { label: "What happens", name: "body", widget: "markdown", modes: ["raw"] }
+                  - { label: "What they give you", name: "give", widget: "string" }
+                  - { label: "What they get", name: "get", widget: "string" }
+              - *buttons
+
+          # ----------------------------------------------------- story -----
+          - label: "Client story"
+            name: "story"
+            widget: "object"
+            summary: "Story - {{fields.heading}}"
+            fields:
+              - *band
+              - *anchor_id
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Screenshot", name: "image", widget: "image", media_library: { config: { multiple: false } } }
+              - *img_w
+              - *img_h
+              - *img_alt
+              - { label: "Caption", name: "caption", widget: "string", required: false }
+              - { label: "Second screenshot", name: "after_image", widget: "image", required: false, media_library: { config: { multiple: false } } }
+              - { label: "Second screenshot width in pixels", name: "after_width", widget: "number", required: false, value_type: "int" }
+              - { label: "Second screenshot height in pixels", name: "after_height", widget: "number", required: false, value_type: "int" }
+              - { label: "Second screenshot description", name: "after_alt", widget: "string", required: false }
+              - { label: "Second caption", name: "after_caption", widget: "string", required: false }
+              - { label: "First subheading", name: "problem_heading", widget: "string" }
+              - { label: "First paragraph", name: "problem", widget: "markdown", modes: ["raw"] }
+              - { label: "Second subheading", name: "change_heading", widget: "string" }
+              - { label: "Second paragraph", name: "change", widget: "markdown", modes: ["raw"] }
               - *buttons
 
           # ------------------------------------------------------- raw -----
@@ -506,7 +585,6 @@ collections:
             fields:
               - *band
               - *center
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string", required: false }
               - { label: "How many across", name: "columns", widget: "select", required: false, default: "g3", options: ["g2", "g3"] }
               - label: "Reviews"
@@ -530,7 +608,6 @@ collections:
             fields:
               - *band
               - *narrow
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string", required: false }
               - label: "Questions"
                 name: "items"
@@ -566,7 +643,6 @@ collections:
             fields:
               - *band
               - *center
-              - *eyebrow
               - { label: "Heading", name: "heading", widget: "string", required: false }
               - { label: "Before photo", name: "before", widget: "image" }
               - { label: "Before photo description", name: "before_alt", widget: "string" }
@@ -610,14 +686,16 @@ collections:
           - { label: "Business / organization name", name: "org_name", widget: "string" }
           - { label: "One-line description (used in the footer)", name: "org_blurb", widget: "text" }
           - { label: "Address", name: "address", widget: "string" }
-          - { label: "Email address", name: "email", widget: "string" }
-          - { label: "Email address, as a button link", name: "email_href", widget: "string",
+          - { label: "Email address", name: "email", widget: "string", required: false, hint: "Leave blank to hide every email link." }
+          - { label: "Email address, as a button link", name: "email_href", widget: "string", required: false,
               hint: "The same email with mailto: in front: mailto:hello@example.com. Change this whenever you change the one above." }
           - { label: "Phone, as people read it", name: "phone", widget: "string", hint: "For example (307) 555-0100" }
           - { label: "Phone, as a phone dials it", name: "phone_dial", widget: "string",
               hint: "Same number, no spaces or brackets, with +1 in front: +13075550100. Change this whenever you change the one above." }
           - { label: "Phone, as a button link", name: "phone_href", widget: "string",
               hint: "The same number with tel: in front: tel:+13075550100. Change this whenever you change the two above." }
+          - { label: "Text message, as a button link", name: "sms_href", widget: "string",
+              hint: "The same number with sms: in front: sms:+13075550100." }
           - { label: "Facebook page", name: "facebook", widget: "string", required: false }
           - { label: "Instagram page", name: "instagram", widget: "string", required: false }
           - { label: "Browser theme colour", name: "theme_color", widget: "string",

@@ -2,9 +2,6 @@
 {%- assign b = include.b -%}
   <section class="band-{{ b.band | default: 'paper' }}">
     <div class="wrap{% if b.narrow != false %} narrow{% endif %}">
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       <h2>{{ b.heading }}</h2>
       {% include md.html text=b.body %}
       <div class="tablewrap">

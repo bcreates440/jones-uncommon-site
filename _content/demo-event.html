@@ -4,12 +4,12 @@ permalink: /demo-event.html
 title: "Demo: annual event — Jones Uncommon"
 description: "A fictional annual-event site, built to show the block system used for real Jones Uncommon client sites."
 jsonld: false
+theme: event
 blocks:
   - type: prose
     band: cream
     narrow: true
     center: true
-    eyebrow: "Demo template"
     body: |
       **This page is a demo, not a real event.** Everything below — the name, the dates, the numbers — is placeholder
       content built to show how an annual event or show comes together: a
@@ -41,7 +41,6 @@ blocks:
     center: true
     columns: g3
     id: schedule
-    eyebrow: "Schedule"
     heading: "What's happening each day"
     cards:
       - title: "Craft & vendor fair"
@@ -66,7 +65,6 @@ blocks:
   - type: faq
     band: cream
     narrow: true
-    eyebrow: "Questions"
     heading: "Before you come"
     items:
       - q: "Do I need to buy tickets in advance?"
@@ -79,7 +77,7 @@ blocks:
   - type: cta
     band: red
     heading: "Running an event like this?"
-    lede: "The same building blocks behind this page — hero, trust bar, schedule, hours, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is exactly why a build costs $800 instead of five figures."
+    lede: "The same building blocks behind this page — hero, trust bar, schedule, hours, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is why a build starts from a finished structure instead of a blank page."
     buttons:
-      - { label: "Get a free quote", url: "contact", style: navy }
+      - { label: "Call or text [[phone]]", link: "phone_href", style: primary }
 ---

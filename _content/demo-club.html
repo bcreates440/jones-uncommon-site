@@ -4,16 +4,16 @@ permalink: /demo-club.html
 title: "Demo: local club or association — Jones Uncommon"
 description: "A fictional club/association site, built to show the block system used for real Jones Uncommon client sites."
 jsonld: false
+theme: club
 blocks:
   - type: prose
     band: cream
     narrow: true
     center: true
-    eyebrow: "Demo template"
     body: |
       **This page is a demo, not a real organization.** Everything below — the name, the numbers, the reviews — is placeholder
       content built to show how a club or association site comes together:
-      a hero, membership numbers, programs, an about section, reviews, and an
+      a hero, a trust bar, programs, an about section, reviews, and an
       FAQ. A real build swaps every word and photo for yours — the WWCA site
       linked from the Work page is the real version of this.
     buttons:
@@ -27,13 +27,12 @@ blocks:
     buttons:
       - { label: "Join the Club", url: "contact", style: primary }
       - { label: "See Upcoming Hikes", url: "#programs", style: navy }
-    note: "200+ members, 12 trails maintained"
+    note: "12 trails maintained"
 
   - type: trustbar
     band: navy
     items:
       - label: "Founded 2010"
-      - label: "200+ members"
       - label: "12 trails maintained"
       - label: "Run entirely by volunteers"
 
@@ -42,7 +41,6 @@ blocks:
     center: true
     columns: g3
     id: programs
-    eyebrow: "Programs"
     heading: "What members get"
     cards:
       - title: "Weekly group hikes"
@@ -60,19 +58,17 @@ blocks:
     narrow: true
     feature: true
     center: true
-    eyebrow: "About"
     heading: "Why the club exists"
     body: |
       Trailhead started as four neighbors clearing a washed-out trail on a
-      Saturday morning. Fifteen years later it's 200-plus members, a standing
-      trail-maintenance crew, and a weekly hike that's rarely missed a week
+      Saturday morning. Fifteen years later it has a standing
+      trail-maintenance crew and a weekly hike that's rarely missed a week
       since 2010.
 
   - type: testimonials
     band: cream
     center: true
     columns: g3
-    eyebrow: "Members say"
     heading: "What it's like to join"
     items:
       - quote: "I showed up to one hike not knowing a soul. Two years later I'm on the maintenance crew."
@@ -91,7 +87,6 @@ blocks:
   - type: faq
     band: paper
     narrow: true
-    eyebrow: "Questions"
     heading: "Before you join"
     items:
       - q: "Do I need hiking experience?"
@@ -104,7 +99,7 @@ blocks:
   - type: cta
     band: red
     heading: "Want a site like this for your club?"
-    lede: "The same building blocks behind this page — hero, trust bar, programs, about, reviews, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is exactly why a build costs $800 instead of five figures."
+    lede: "The same building blocks behind this page — hero, trust bar, programs, about, reviews, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is why a build starts from a finished structure instead of a blank page."
     buttons:
-      - { label: "Get a free quote", url: "contact", style: navy }
+      - { label: "Call or text [[phone]]", link: "phone_href", style: primary }
 ---

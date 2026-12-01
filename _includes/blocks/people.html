@@ -9,15 +9,9 @@
     <div class="wrap">
       {%- if b.center %}
       <div class="center" style="margin-bottom:2rem">
-        {%- if b.eyebrow %}
-        <p class="eyebrow">{{ b.eyebrow }}</p>
-        {%- endif %}
         <h2>{{ b.heading }}</h2>
       </div>
       {%- else %}
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       <h2>{{ b.heading }}</h2>
       {%- endif %}
       <ul class="people"{% if b.columns %} style="grid-template-columns:repeat({{ b.columns }},1fr)"{% endif %}>
@@ -28,7 +22,7 @@
           {%- if p.detail %}
           <p>{{ p.detail }}</p>
           {%- else %}
-          <p>{{ p.town }}<br><a href="tel:{{ p.phone_dial }}">{{ p.phone }}</a>{% if p.email %}<br>
+          <p>{{ p.town }}<br><a href="tel:{{ p.phone_dial }}">{{ p.phone }}</a>{% if p.email and p.email != "" %}<br>
              <a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}</p>
           {%- endif %}
           {%- if p.note %}

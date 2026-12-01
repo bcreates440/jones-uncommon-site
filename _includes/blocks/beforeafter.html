@@ -6,9 +6,6 @@
 {%- assign b = include.b -%}
   <section class="band-{{ b.band | default: 'paper' }}">
     <div class="wrap{% if b.center %} center{% endif %}">
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       {%- if b.heading %}
       <h2>{{ b.heading }}</h2>
       {%- endif %}

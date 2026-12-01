@@ -9,8 +9,6 @@
   <div class="wrap">
     <div class="fgrid">
       <div class="fbrand">
-        <img src="images/logo.png" alt="{{ s.org_name }} logo"
-             width="74" height="74" loading="lazy">
         <p><strong>{{ s.org_name }}</strong><br>
         {{ s.org_blurb }}</p>
       </div>
@@ -38,10 +36,12 @@
       <div>
         <h3>Contact</h3>
         <p>
-          {{ s.org_name }}<br>
           {{ s.address }}<br>
+          {%- if s.email != "" %}
           <a href="mailto:{{ s.email }}">{{ s.email }}</a><br>
-          <a href="tel:{{ s.phone_dial }}">{{ s.phone }}</a>
+          {%- endif %}
+          <a href="{{ s.phone_href }}">Call {{ s.phone }}</a><br>
+          <a href="{{ s.sms_href }}">Send a text</a>
         </p>
       </div>
     </div>

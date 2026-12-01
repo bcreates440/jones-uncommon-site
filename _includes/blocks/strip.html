@@ -6,9 +6,6 @@
   <section class="band-{{ b.band | default: 'cream' }}"{% if b.id %} id="{{ b.id }}"{% endif %}>
     <div class="wrap">
       <div class="center" style="margin-bottom:{{ b.heading_gap | default: '1.6rem' }}">
-        {%- if b.eyebrow %}
-        <p class="eyebrow">{{ b.eyebrow }}</p>
-        {%- endif %}
         <h2>{{ b.heading }}</h2>
       </div>
       <div class="strip">

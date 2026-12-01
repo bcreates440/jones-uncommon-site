@@ -2,15 +2,15 @@
 # footer. Drag to reorder in the editor. A page added here must already
 # exist in _content/.
 items:
-  - slug: index
-    url: ./
-    label: Home
   - slug: work
     url: work
     label: Work
   - slug: services
     url: services
-    label: Services
+    label: Plans
+  - slug: about
+    url: ./#about
+    label: About us
   - slug: contact
     url: contact
     label: Contact

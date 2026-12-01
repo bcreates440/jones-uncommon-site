@@ -1,0 +1,24 @@
+{%- comment -%}
+  Numbered steps, in order. Each shows what the customer gives and what they get.
+{%- endcomment -%}
+{%- assign b = include.b -%}
+  <section class="band-{{ b.band | default: 'paper' }}"{% if b.id %} id="{{ b.id }}"{% endif %}>
+    <div class="wrap">
+      {%- if b.heading %}
+      <h2>{{ b.heading }}</h2>
+      {%- endif %}
+      <ol class="step-list">
+        {%- for step in b.steps %}
+        <li class="step">
+          <div>
+            <h3>{{ step.title }}</h3>
+            {% include md.html text=step.body %}
+          </div>
+          <div class="step-io"><b>You give</b>{% include md.html text=step.give inline=true %}</div>
+          <div class="step-io"><b>You get</b>{% include md.html text=step.get inline=true %}</div>
+        </li>
+        {%- endfor %}
+      </ol>
+      {%- include blocks/buttons.html buttons=b.buttons %}
+    </div>
+  </section>

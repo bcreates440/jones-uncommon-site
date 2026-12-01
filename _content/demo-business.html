@@ -4,12 +4,12 @@ permalink: /demo-business.html
 title: "Demo: local business — Jones Uncommon"
 description: "A fictional local-service business site, built to show the block system used for real Jones Uncommon client sites."
 jsonld: false
+theme: business
 blocks:
   - type: prose
     band: cream
     narrow: true
     center: true
-    eyebrow: "Demo template"
     body: |
       **This page is a demo, not a real business.** Everything below — the name, the reviews, the numbers — is placeholder
       content built to show how a local trade or service site comes together:
@@ -25,13 +25,11 @@ blocks:
     buttons:
       - { label: "Get a Quote", url: "contact", style: primary }
       - { label: "Tap to Call", url: "tel:+13075550100", style: navy }
-    note: "4.9 out of 5 from 120+ reviews"
 
   - type: trustbar
     band: navy
     items:
       - label: "Licensed & insured"
-      - label: "4.9 from 120+ reviews"
       - label: "Serving Example County since 2011"
       - label: "Free written quotes"
 
@@ -39,7 +37,6 @@ blocks:
     band: cream
     center: true
     columns: g3
-    eyebrow: "Services"
     heading: "What we do"
     cards:
       - title: "Lawn care"
@@ -56,7 +53,6 @@ blocks:
     band: paper
     center: true
     columns: g3
-    eyebrow: "Reviews"
     heading: "What the neighbors say"
     items:
       - quote: "Showed up on time, quoted a fair price, and the yard has never looked better."
@@ -80,12 +76,11 @@ blocks:
       - { day: "Monday – Friday", time: "7am – 6pm" }
       - { day: "Saturday", time: "8am – 2pm" }
       - { day: "Sunday", time: "Closed" }
-    note: "Quotes booked by phone or the form below, any day of the week."
+    note: "Quotes booked by phone, any day of the week."
 
   - type: faq
     band: paper
     narrow: true
-    eyebrow: "Questions"
     heading: "Before you call"
     items:
       - q: "How fast can you get a quote out?"
@@ -98,7 +93,7 @@ blocks:
   - type: cta
     band: red
     heading: "Want your own site built this way?"
-    lede: "The same building blocks behind this page — hero, trust bar, services, reviews, hours, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is exactly why a build costs $800 instead of five figures."
+    lede: "The same building blocks behind this page — hero, trust bar, services, reviews, hours, FAQ — are what every Jones Uncommon site is assembled from. Reusing a proven structure is why a build starts from a finished structure instead of a blank page."
     buttons:
-      - { label: "Get a free quote", url: "contact", style: navy }
+      - { label: "Call or text [[phone]]", link: "phone_href", style: primary }
 ---

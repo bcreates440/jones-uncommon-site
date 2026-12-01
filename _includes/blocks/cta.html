@@ -1,6 +1,6 @@
-{%- comment -%} The closing red band that asks the visitor to do something. {%- endcomment -%}
+{%- comment -%} The closing band that asks the visitor to call. The phone number is set huge. {%- endcomment -%}
 {%- assign b = include.b -%}
-  <section class="band-{{ b.band | default: 'red' }}">
+  <section class="band-{{ b.band | default: 'red' }} cta">
     <div class="wrap narrow center">
       <h2>{{ b.heading }}</h2>
       {%- if b.lede %}

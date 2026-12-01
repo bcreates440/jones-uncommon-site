@@ -1,21 +1,16 @@
 {%- comment -%}
-  The logo bar and main navigation. Written once, used by every page.
-  The links come from _data/nav.yml. The red underline on the current page is
-  handled automatically by comparing each link's slug to the page's own slug.
+  The masthead: name, main navigation and the phone number. Written once, used
+  by every page. The links come from _data/nav.yml. The underline on the current
+  page is handled automatically by comparing each link's slug to the page's own.
 {%- endcomment -%}
 {%- assign s = site.data.site -%}
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="hbar">
-    <a class="brand" href="./">
-      <img src="images/logo.png" alt="{{ s.org_name }} logo"
-           width="52" height="52">
-      <span class="brandtext">
-        <b>{{ s.org_name }}</b>
-      </span>
-    </a>
+    <a class="brand" href="./">{{ s.org_name }}</a>
+    <a class="head-call" href="{{ s.phone_href }}"><span class="hc-word">Call</span><span class="hc-num">{{ s.phone }}</span></a>
     <input class="nav-toggle" type="checkbox" id="navtoggle" aria-label="Open menu">
-    <label class="nav-label" for="navtoggle" aria-hidden="true">&#9776;</label>
+    <label class="nav-label" for="navtoggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></label>
     <nav class="nav" aria-label="Main">
       <ul>
 {%- for item in site.data.nav.items %}

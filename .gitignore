@@ -19,3 +19,8 @@ vendor/
 
 # Wrangler local dev cache
 .wrangler/
+
+
+# Design reference screenshots (other people's work) and local tool state
+refs/
+.impeccable/

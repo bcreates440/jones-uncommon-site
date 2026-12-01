@@ -6,7 +6,7 @@
     band      paper, cream, navy or red
     columns   g2 or g3 - how many across on a wide screen
     center    true puts the section heading in the middle
-    accent    false removes the red edge from every card
+    accent    false leaves every card white instead of highlighted
     callout   a boxed note under the grid
   On a card:
     accent    overrides the section setting for this card alone
@@ -18,17 +18,14 @@
       {%- if b.heading %}
       {%- if b.center %}
       <div class="center" style="margin-bottom:2rem">
-        {%- if b.eyebrow %}
-        <p class="eyebrow">{{ b.eyebrow }}</p>
-        {%- endif %}
         <h2>{{ b.heading }}</h2>
       </div>
       {%- else %}
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       <h2>{{ b.heading }}</h2>
       {%- endif %}
+      {%- endif %}
+      {%- if b.lede %}
+      <p class="lede">{% include md.html text=b.lede inline=true %}</p>
       {%- endif %}
       <div class="grid {{ b.columns | default: 'g3' }}">
         {%- for card in b.cards %}

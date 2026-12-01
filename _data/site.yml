@@ -9,17 +9,15 @@
 # ===========================================================================
 
 org_name:   "Jones Uncommon"
-org_blurb:  "Professional websites you own — without the agency overhead."
+org_blurb:  "Websites for Utah County shops, built and looked after locally."
 
 # --- how people reach them --------------------------------------------------
 # Sits in the footer's contact block where a street address normally goes.
-# Deliberately names no location - Jones Uncommon is remote-first and isn't
-# chasing local map rankings for itself. (Client sites are the opposite: they
-# ARE local businesses, so a real address here matters for their search
-# results - see the footer.html comment about NAP consistency.)
-address:      "Remote-first. Quick, straightforward website work, wherever you are."
-# TODO(Blake): real inbox once jonesuncommon.com exists (or use one now).
-email:        "hello@jonesuncommon.com"
+# The area served, not a street address: there is no shopfront to visit.
+address:      "Utah County, Utah"
+# TODO(Blake): add a working inbox. Left empty on purpose: jonesuncommon.com is
+# not registered, and the site hides every email link while this is blank.
+email:        ""
 
 # Written out for people, again in the format a phone dials, and again as a
 # link a button can point at. ALL THREE must be changed together.
@@ -27,9 +25,10 @@ email:        "hello@jonesuncommon.com"
 phone:        "(208) 550-7477"
 phone_dial:   "+12085507477"
 phone_href:   "tel:+12085507477"
+sms_href:     "sms:+12085507477"
 
 # The email again, as a link a button can point at. Change with `email` above.
-email_href:   "mailto:hello@jonesuncommon.com"
+email_href:   ""
 
 # --- elsewhere on the web ----------------------------------------------------
 facebook:     ""
@@ -38,7 +37,7 @@ instagram:    ""
 # The colour a mobile browser tints its own chrome with. Keep it the same as
 # --brand in css/styles.css. (It cannot read the CSS token, so it is the one
 # colour that has to be stated twice - change both together.)
-theme_color:  "#2D3142"
+theme_color:  "#0f5c45"
 
 # --- the picture used when a link is shared on Facebook etc. ----------------
-share_image:  "images/logo.png"
+share_image:  "images/share.png"

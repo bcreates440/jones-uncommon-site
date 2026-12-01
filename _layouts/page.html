@@ -12,7 +12,7 @@
 <head>
 {%- include head.html %}
 </head>
-<body>
+<body{% if page.theme %} class="theme-{{ page.theme }}"{% endif %}>
 {% include icons.html %}
 {% include header.html %}
 <main id="main">
@@ -36,6 +36,9 @@
 {%- when 'trustbar' %}{% include blocks/trustbar.html b=b %}
 {%- when 'beforeafter' %}{% include blocks/beforeafter.html b=b %}
 {%- when 'hours' %}{% include blocks/hours.html b=b %}
+{%- when 'plans' %}{% include blocks/plans.html b=b %}
+{%- when 'steps' %}{% include blocks/steps.html b=b %}
+{%- when 'story' %}{% include blocks/story.html b=b %}
 {%- when 'raw' %}{{ b.html }}
 {%- else %}<!-- unknown block type "{{ b.type }}" - check the spelling against _includes/blocks/ -->
 {%- endcase %}

@@ -1,6 +1,6 @@
 {%- comment -%}
-  Reviews with attribution. Optional star rating, drawn as text characters so
-  no icon or image is needed. Use "columns" g2 or g3.
+  Reviews with attribution. Optional star rating, drawn from the
+  icon sprite. Use "columns" g2 or g3.
 {%- endcomment -%}
 {%- assign b = include.b -%}
   <section class="band-{{ b.band | default: 'cream' }}">
@@ -8,15 +8,9 @@
       {%- if b.heading %}
       {%- if b.center %}
       <div class="center" style="margin-bottom:2rem">
-        {%- if b.eyebrow %}
-        <p class="eyebrow">{{ b.eyebrow }}</p>
-        {%- endif %}
         <h2>{{ b.heading }}</h2>
       </div>
       {%- else %}
-      {%- if b.eyebrow %}
-      <p class="eyebrow">{{ b.eyebrow }}</p>
-      {%- endif %}
       <h2>{{ b.heading }}</h2>
       {%- endif %}
       {%- endif %}
@@ -24,8 +18,8 @@
         {%- for rev in b.items %}
         <figure class="card testimonial">
           {%- if rev.rating %}
-          <p class="stars" aria-label="{{ rev.rating }} out of 5 stars">
-            {%- for i in (1..5) %}{% if i <= rev.rating %}★{% else %}☆{% endif %}{% endfor -%}
+          <p class="stars" role="img" aria-label="{{ rev.rating }} out of 5 stars">
+            {%- for i in (1..5) %}<svg class="icon{% if i <= rev.rating %} on{% endif %}" aria-hidden="true"><use href="#i-star"></use></svg>{% endfor -%}
           </p>
           {%- endif %}
           <blockquote>{% include md.html text=rev.quote inline=true %}</blockquote>

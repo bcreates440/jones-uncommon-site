@@ -23,8 +23,8 @@ instead.
 
 | | |
 |---|---|
-| **Live site (current)** | https://jones-uncommon-site.bcreates440.workers.dev/ |
-| **Live site (future)** | jonesuncommon.com — not registered yet |
+| **Live site** | https://jonesuncommon.com/ |
+| **Cloudflare preview address** | https://jones-uncommon-site.bcreates440.workers.dev/ |
 | **Editor** | https://jones-uncommon-site.bcreates440.workers.dev/admin/ |
 | **Hosting** | Cloudflare Worker `jones-uncommon-site` (static assets only, no code), built by Workers Builds from `main`. Config in `wrangler.toml`. Why not GitHub Pages: `ops/design/hosting-decision.md` |
 | **GitHub repo** | https://github.com/bcreates440/jones-uncommon-site — public, branch `main` |
@@ -173,12 +173,9 @@ Same rules as every site built on this stack:
 
 ## Pending tasks
 
-- **Domain** — register jonesuncommon.com with Cloudflare Registrar (at cost;
-  DNS lands on Cloudflare automatically), then add it as a Custom Domain on
-  the `jones-uncommon-site` Worker. Then switch `_config.yml`'s `url`,
-  `admin/config.yml`'s `site_url`/`display_url`, `robots.txt` and
-  `sitemap.xml` from the workers.dev address. Turn on Email Routing to make
-  `hello@jonesuncommon.com` real.
+- **Prices** - the site shows one figure, the starting price in the home page
+  cost question ($199 a month, no money down, 12-month minimum). Keep it in
+  step with `ops/design/offering-and-pricing.md`.
 - **Headshot** — the About section on the home page is a text-only `prose`
   block on purpose, because a `split` block with an empty `image:` renders a
   broken image. Once there's a real photo: change that block's type to
@@ -191,9 +188,9 @@ Same rules as every site built on this stack:
 - **Copy review** — the About paragraph and the rest of the site copy were
   drafted for Blake, not by him. Everything in it is factually true as far as
   it goes, but it has not been checked against how he'd actually say it.
-- **Email address** — `hello@jonesuncommon.com` does not exist until the
-  domain is registered. It is published on the contact page and in the footer,
-  so mail sent there currently goes nowhere.
+- **Email address** - no `hello@jonesuncommon.com` inbox yet, so the site
+  publishes no email. Turn on Cloudflare Email Routing, then fill in
+  `_data/site.yml`.
 - ~~Intake-form backend~~ — **resolved 2026-09-20**: no form on this site by
   design. Client sites use Formspree's free tier, client-owned. See
   `ops/design/form-backend-decision.md`.
@@ -204,14 +201,6 @@ Same rules as every site built on this stack:
   "mock local business") are placeholders; not built yet.
 - **Brand pass** — swap the inherited WWCA color palette in
   `css/styles.css` for Jones Uncommon's own, if there is one.
-- **AI services page** — decided 2026-11-26 (D1 in
-  `Workspaces\ai-setup-service\2026-11-25-plan.md`): the AI setup service
-  (training hour, setup, custom builds incl. lead-finding, retainer) is sold
-  under the Jones Uncommon name. Add one page for it once prices are set
-  (D6 in that plan). If the tagline changes to cover both services (idea:
-  "Websites and AI tools you own"), check it against
-  `ops/design/client-agreement.md` first: on the monthly plan the site stays
-  on our accounts, so "you own" is only fully true after the clean-cut.
 
 ---
 

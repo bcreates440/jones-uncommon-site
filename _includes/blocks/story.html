@@ -1,0 +1,35 @@
+{%- comment -%}
+  A client feature: before and after pictures side by side, each with a
+  short account under it.
+{%- endcomment -%}
+{%- assign b = include.b -%}
+  <section class="band-{{ b.band | default: 'cream' }}"{% if b.id %} id="{{ b.id }}"{% endif %}>
+    <div class="wrap">
+      <h2 class="story-head">{{ b.heading }}</h2>
+      <div class="story-spread">
+        <div class="story-side">
+          <figure>
+            <img src="{{ b.image }}" {% if b.image_width %}width="{{ b.image_width }}" height="{{ b.image_height }}" {% endif %}loading="lazy" alt="{{ b.image_alt }}">
+            {%- if b.caption %}
+            <figcaption>{% include md.html text=b.caption inline=true %}</figcaption>
+            {%- endif %}
+          </figure>
+          <h3>{{ b.problem_heading }}</h3>
+          {% include md.html text=b.problem %}
+        </div>
+        <div class="story-side">
+          {%- if b.after_image %}
+          <figure>
+            <img src="{{ b.after_image }}" {% if b.after_width %}width="{{ b.after_width }}" height="{{ b.after_height }}" {% endif %}loading="lazy" alt="{{ b.after_alt }}">
+            {%- if b.after_caption %}
+            <figcaption>{% include md.html text=b.after_caption inline=true %}</figcaption>
+            {%- endif %}
+          </figure>
+          {%- endif %}
+          <h3>{{ b.change_heading }}</h3>
+          {% include md.html text=b.change %}
+        </div>
+      </div>
+      {%- include blocks/buttons.html buttons=b.buttons %}
+    </div>
+  </section>
