@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "title": "Design System: Jones Uncommon",
+  "extensions": {
+    "colorMeta": {
+      "brand": {
+        "role": "primary",
+        "displayName": "Enamel Blue",
+        "canonical": "#14307a",
+        "tonalRamp": [
+          "oklch(15% 0.052 265)",
+          "oklch(26% 0.072 265)",
+          "oklch(38% 0.092 265)",
+          "oklch(49% 0.112 265)",
+          "oklch(61% 0.130 265)",
+          "oklch(72% 0.110 265)",
+          "oklch(84% 0.090 265)",
+          "oklch(95% 0.070 265)"
+        ]
+      },
+      "brand-2": {
+        "role": "primary",
+        "displayName": "Fresh Enamel",
+        "canonical": "#1f4096",
+        "tonalRamp": [
+          "oklch(15% 0.059 265)",
+          "oklch(26% 0.081 265)",
+          "oklch(38% 0.103 265)",
+          "oklch(49% 0.126 265)",
+          "oklch(61% 0.145 265)",
+          "oklch(72% 0.123 265)",
+          "oklch(84% 0.101 265)",
+          "oklch(95% 0.078 265)"
+        ]
+      },
+      "brand-deep": {
+        "role": "primary",
+        "displayName": "Shade Blue",
+        "canonical": "#0b1c4d",
+        "tonalRamp": [
+          "oklch(15% 0.037 265)",
+          "oklch(26% 0.052 265)",
+          "oklch(38% 0.066 265)",
+          "oklch(49% 0.080 265)",
+          "oklch(61% 0.093 265)",
+          "oklch(72% 0.078 265)",
+          "oklch(84% 0.064 265)",
+          "oklch(95% 0.050 265)"
+        ]
+      },
+      "highlight": {
+        "role": "secondary",
+        "displayName": "Sign Yellow",
+        "canonical": "#ffc400",
+        "tonalRamp": [
+          "oklch(15% 0.070 87)",
+          "oklch(26% 0.096 87)",
+          "oklch(38% 0.123 87)",
+          "oklch(49% 0.149 87)",
+          "oklch(61% 0.172 87)",
+          "oklch(72% 0.146 87)",
+          "oklch(84% 0.119 87)",
+          "oklch(95% 0.093 87)"
+        ]
+      },
+      "highlight-hover": {
+        "role": "secondary",
+        "displayName": "Lit Yellow",
+        "canonical": "#ffd23a",
+        "tonalRamp": [
+          "oklch(15% 0.066 91)",
+          "oklch(26% 0.091 91)",
+          "oklch(38% 0.116 91)",
+          "oklch(49% 0.141 91)",
+          "oklch(61% 0.163 91)",
+          "oklch(72% 0.138 91)",
+          "oklch(84% 0.113 91)",
+          "oklch(95% 0.088 91)"
+        ]
+      },
+      "glass": {
+        "role": "neutral",
+        "displayName": "Window Glass",
+        "canonical": "#dfeaf0",
+        "tonalRamp": [
+          "oklch(15% 0.006 231)",
+          "oklch(26% 0.008 231)",
+          "oklch(38% 0.010 231)",
+          "oklch(49% 0.012 231)",
+          "oklch(61% 0.014 231)",
+          "oklch(72% 0.012 231)",
+          "oklch(84% 0.010 231)",
+          "oklch(95% 0.008 231)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Frame White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Lettering Ink",
+        "canonical": "#152447",
+        "tonalRamp": [
+          "oklch(15% 0.027 265)",
+          "oklch(26% 0.038 265)",
+          "oklch(38% 0.048 265)",
+          "oklch(49% 0.059 265)",
+          "oklch(61% 0.068 265)",
+          "oklch(72% 0.057 265)",
+          "oklch(84% 0.047 265)",
+          "oklch(95% 0.036 265)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3b4a6e",
+        "tonalRamp": [
+          "oklch(15% 0.025 266)",
+          "oklch(26% 0.035 266)",
+          "oklch(38% 0.045 266)",
+          "oklch(49% 0.055 266)",
+          "oklch(61% 0.063 266)",
+          "oklch(72% 0.053 266)",
+          "oklch(84% 0.044 266)",
+          "oklch(95% 0.034 266)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Putty Line",
+        "canonical": "#b4c8d6",
+        "tonalRamp": [
+          "oklch(15% 0.012 238)",
+          "oklch(26% 0.016 238)",
+          "oklch(38% 0.021 238)",
+          "oklch(49% 0.025 238)",
+          "oklch(61% 0.029 238)",
+          "oklch(72% 0.025 238)",
+          "oklch(84% 0.020 238)",
+          "oklch(95% 0.016 238)"
+        ]
+      },
+      "stripe": {
+        "role": "neutral",
+        "displayName": "Pale Stripe",
+        "canonical": "#eef4f7",
+        "tonalRamp": [
+          "oklch(15% 0.003 229)",
+          "oklch(26% 0.004 229)",
+          "oklch(38% 0.005 229)",
+          "oklch(49% 0.006 229)",
+          "oklch(61% 0.007 229)",
+          "oklch(72% 0.006 229)",
+          "oklch(84% 0.005 229)",
+          "oklch(95% 0.004 229)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "White on Blue",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "on-brand": {
+        "role": "neutral",
+        "displayName": "Glass on Blue",
+        "canonical": "#dfeaf0",
+        "tonalRamp": [
+          "oklch(15% 0.006 231)",
+          "oklch(26% 0.008 231)",
+          "oklch(38% 0.010 231)",
+          "oklch(49% 0.012 231)",
+          "oklch(61% 0.014 231)",
+          "oklch(72% 0.012 231)",
+          "oklch(84% 0.010 231)",
+          "oklch(95% 0.008 231)"
+        ]
+      },
+      "on-brand-soft": {
+        "role": "neutral",
+        "displayName": "Quiet on Blue",
+        "canonical": "#c2cfee",
+        "tonalRamp": [
+          "oklch(15% 0.018 267)",
+          "oklch(26% 0.025 267)",
+          "oklch(38% 0.032 267)",
+          "oklch(49% 0.039 267)",
+          "oklch(61% 0.045 267)",
+          "oklch(72% 0.038 267)",
+          "oklch(84% 0.031 267)",
+          "oklch(95% 0.024 267)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "focus-halo": {
+        "role": "neutral",
+        "displayName": "Focus Halo",
+        "canonical": "#0b1c4d",
+        "tonalRamp": [
+          "oklch(15% 0.037 265)",
+          "oklch(26% 0.052 265)",
+          "oklch(38% 0.066 265)",
+          "oklch(49% 0.080 265)",
+          "oklch(61% 0.093 265)",
+          "oklch(72% 0.078 265)",
+          "oklch(84% 0.064 265)",
+          "oklch(95% 0.050 265)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Painted Display",
+        "purpose": "Home headline only."
+      },
+      "script": {
+        "displayName": "Script Line",
+        "purpose": "Headline lead-in and footer signature."
+      },
+      "h1": {
+        "displayName": "Page Head",
+        "purpose": "Interior page headings."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Card Title",
+        "purpose": "Card headings."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Opening lines."
+      },
+      "body": {
+        "displayName": "Reading Text",
+        "purpose": "Paragraphs and lists."
+      },
+      "nav": {
+        "displayName": "Navigation",
+        "purpose": "Header links."
+      },
+      "label": {
+        "displayName": "Plate Lettering",
+        "purpose": "Button plates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate-shade",
+        "value": "6px 6px 0 var(--brand)",
+        "purpose": "Buttons and cards on light surfaces."
+      },
+      {
+        "name": "hero-plate-shade",
+        "value": "7px 7px 0 var(--brand)",
+        "purpose": "The hero call plate."
+      },
+      {
+        "name": "wall-shade",
+        "value": "6px 6px 0 var(--brand-deep)",
+        "purpose": "Buttons, cards and stats frame on blue."
+      },
+      {
+        "name": "accent-card-shade",
+        "value": "10px 10px 0 var(--brand-deep)",
+        "purpose": "Accent card."
+      },
+      {
+        "name": "letter-shade",
+        "value": "9px 9px 0 var(--brand)",
+        "purpose": "Home headline text-shadow; 6px under 640px."
+      },
+      {
+        "name": "band-heading-shade",
+        "value": "5px 5px 0 var(--brand-deep)",
+        "purpose": "Headings on blue bands."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 6px var(--focus-halo)",
+        "purpose": "With a 3px white outline."
+      }
+    ],
+    "motion": [
+      {
+        "name": "plate-press",
+        "value": ".14s ease-out",
+        "purpose": "Transform, shade and background on plates."
+      },
+      {
+        "name": "shade-out",
+        "value": ".28s ease-out .12s backwards",
+        "purpose": "Headline shade slides out once on load."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "820px"
+      },
+      {
+        "name": "hero-nowrap",
+        "value": "900px"
+      },
+      {
+        "name": "stack",
+        "value": "980px"
+      },
+      {
+        "name": "three-up",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Call Plate",
+      "kind": "button",
+      "description": "The primary action; on own pages, calling.",
+      "html": "<a class=\"ds-btn-primary\" href=\"tel:+12085507477\">Call or text (208) 550-7477</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.5rem .6rem;border:4px solid var(--brand);border-radius:var(--radius);box-shadow:var(--shade);font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.5rem;line-height:1.1;text-decoration:none;cursor:pointer;background:var(--highlight);color:var(--brand);transition:transform .14s ease-out,box-shadow .14s ease-out,background-color .14s ease-out} .ds-btn-primary:hover{background:var(--highlight-hover);transform:translate(2px,2px);box-shadow:4px 4px 0 var(--brand)} .ds-btn-primary:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--brand)} .ds-btn-primary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--focus-halo)} @media (prefers-reduced-motion:reduce){.ds-btn-primary{transition:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Navy Button",
+      "kind": "button",
+      "description": "Second action on light surfaces.",
+      "html": "<a class=\"ds-btn-navy\" href=\"#\">See the schedule</a>",
+      "css": ".ds-btn-navy{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.5rem .6rem;border:4px solid var(--brand);border-radius:var(--radius);box-shadow:var(--shade);font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.5rem;line-height:1.1;text-decoration:none;cursor:pointer;background:var(--brand);color:var(--paper);transition:transform .14s ease-out,box-shadow .14s ease-out,background-color .14s ease-out} .ds-btn-navy:hover{background:var(--brand-2);transform:translate(2px,2px);box-shadow:4px 4px 0 var(--brand)} .ds-btn-navy:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--brand)} .ds-btn-navy:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--focus-halo)} @media (prefers-reduced-motion:reduce){.ds-btn-navy{transition:none}}",
+      "refersTo": "button-navy"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "description": "Quiet plate for links onward.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Read the case study</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.5rem .6rem;border:4px solid var(--brand);border-radius:var(--radius);box-shadow:var(--shade);font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.5rem;line-height:1.1;text-decoration:none;cursor:pointer;background:var(--paper);color:var(--brand);transition:transform .14s ease-out,box-shadow .14s ease-out,background-color .14s ease-out} .ds-btn-outline:hover{background:var(--glass);transform:translate(2px,2px);box-shadow:4px 4px 0 var(--brand)} .ds-btn-outline:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--brand)} .ds-btn-outline:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--focus-halo)} @media (prefers-reduced-motion:reduce){.ds-btn-outline{transition:none}}",
+      "refersTo": "button-outline"
+    },
+    {
+      "name": "Price Plate",
+      "kind": "chip",
+      "description": "A price, on yellow.",
+      "html": "<span class=\"ds-price\">$1,500 + $99/mo</span>",
+      "css": ".ds-price{display:inline-block;background:var(--highlight);color:var(--brand);font-family:var(--display);font-weight:700;font-size:2.1rem;line-height:1;padding:.3rem .6rem .2rem;border:3px solid var(--brand);border-radius:var(--radius);font-variant-numeric:tabular-nums}",
+      "refersTo": "price"
+    },
+    {
+      "name": "Painted Card",
+      "kind": "card",
+      "description": "White card with painted border and shade.",
+      "html": "<article class=\"ds-card\"><h3>Website</h3><p>I keep it online and make changes when you ask.</p></article>",
+      "css": ".ds-card{background:var(--paper);color:var(--ink);border:4px solid var(--brand);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shade);font-family:var(--font)} .ds-card h3{margin:0 0 .45em;color:var(--brand);font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.9rem;line-height:1.05}",
+      "refersTo": "card"
+    },
+    {
+      "name": "Accent Card",
+      "kind": "card",
+      "description": "The one plan picked out of a row.",
+      "html": "<article class=\"ds-accent\"><h3>Growth</h3><p>The website plan, plus I keep your Google Business Profile up.</p></article>",
+      "css": ".ds-accent{background:var(--brand);color:var(--on-brand);border-radius:var(--radius);padding:1.8rem;box-shadow:10px 10px 0 var(--brand-deep);outline:4px solid var(--paper);outline-offset:-10px;font-family:var(--font)} .ds-accent h3{margin:0 0 .45em;color:var(--on-dark);font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.9rem}",
+      "refersTo": "card-accent"
+    },
+    {
+      "name": "Window Navigation",
+      "kind": "nav",
+      "description": "Header bar inside the white-framed glass.",
+      "html": "<header class=\"ds-window\"><a class=\"ds-brand\" href=\"#\">Jones Uncommon &middot; Utah County</a><nav><a href=\"#\">Work</a><a href=\"#\" aria-current=\"page\">Plans</a><a href=\"#\">About Blake</a></nav></header>",
+      "css": ".ds-window{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;background:var(--glass);border:8px solid var(--paper);padding:1rem 1.5rem;font-family:var(--font);font-weight:700;font-size:1.25rem} .ds-window a{display:inline-flex;align-items:center;min-height:44px;color:var(--brand);text-decoration:none} .ds-brand{margin-right:auto} .ds-window nav{display:flex;flex-wrap:wrap;gap:36px} .ds-window nav a:hover,.ds-window nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.2em} .ds-window a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--focus-halo)}",
+      "refersTo": "window"
+    },
+    {
+      "name": "Painted Headline",
+      "kind": "custom",
+      "description": "Script lead-in over drop-shaded capitals.",
+      "html": "<h1 class=\"ds-hl\"><span class=\"ds-script\">websites for</span><span class=\"ds-paint\">Utah County shops</span></h1>",
+      "css": ".ds-hl{margin:0;padding:1rem;background:var(--glass);text-align:center;color:var(--brand)} .ds-script{display:block;font-family:var(--script);font-weight:400;font-size:2.6rem;line-height:1} .ds-paint{display:block;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:4rem;line-height:1;color:var(--paper);-webkit-text-stroke:3px var(--brand);text-shadow:6px 6px 0 var(--brand)}"
+    },
+    {
+      "name": "FAQ Row",
+      "kind": "custom",
+      "description": "Native disclosure with a drawn plus.",
+      "html": "<details class=\"ds-faq\"><summary>How long does it take?</summary><div>Most sites go from your content to a live site in days.</div></details>",
+      "css": ".ds-faq{border-top:3px solid var(--brand);border-bottom:3px solid var(--brand);font-family:var(--font);color:var(--ink)} .ds-faq summary{display:flex;gap:.9rem;align-items:center;min-height:60px;cursor:pointer;list-style:none;font-weight:700;font-size:1.2rem;color:var(--brand)} .ds-faq summary::-webkit-details-marker{display:none} .ds-faq summary::before{content:'';flex:none;width:18px;height:18px;background:linear-gradient(currentColor,currentColor) center/18px 4px no-repeat,linear-gradient(currentColor,currentColor) center/4px 18px no-repeat} .ds-faq[open] summary::before{background:linear-gradient(currentColor,currentColor) center/18px 4px no-repeat} .ds-faq summary:hover{text-decoration:underline} .ds-faq summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--focus-halo)} .ds-faq div{padding:0 0 1.2rem 2.1rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Painted Window",
+    "overview": "The site is a hand-lettered shop window. An enamel blue wall surrounds pale window glass held in white frame paint. Headings are painted capitals, the home headline carries a script line and a hard drop-shade, and one yellow is held back for the thing to press and the thing it costs.\n\nIt is bold and plain at once. Surfaces are flat paint, edges are thick and visible, and depth is a solid offset shade, the way a sign painter does it. Reading text stays large and quiet so an older owner on a phone can get through it. The work is shown as large framed screenshots before it is described.\n\nThis look belongs to Jones Uncommon's own site and the demo pages that share its stylesheet. Each client gets a look designed for that business, so these values are not a house style to copy onto client sites.",
+    "keyCharacteristics": [
+      "Enamel blue wall, pale glass, white frame paint, one yellow.",
+      "Passion One capitals, a Yellowtail script line, Figtree reading text.",
+      "Thick painted borders and rules, one small corner radius.",
+      "Solid offset shades that plates press into.",
+      "Full-width bands alternating white, glass and blue."
+    ],
+    "rules": [
+      {
+        "name": "The One Yellow Rule",
+        "body": "Yellow marks the primary action (on the business's own pages, calling) and prices. It is never a section background, border, icon or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Root Only Rule",
+        "body": "Every colour in the stylesheet is a `:root` token; templates and content carry none. A rebrand edits `:root`, plus the browser theme colour in the site data, which cannot read the token and must match `brand`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Block Rule",
+        "body": "A white block placed on a blue band keeps blue headings, ink text and blue links. Any new light block must be added to that list in the stylesheet.",
+        "section": "colors"
+      },
+      {
+        "name": "The Painted Capitals Rule",
+        "body": "Passion One is for headings, button plates, prices, big figures and the how-it-works terms. Paragraphs, navigation and answers are Figtree.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Script Line Rule",
+        "body": "Yellowtail appears as part of the headline sentence and as the footer signature. It is not a label stacked above section headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Press Rule",
+        "body": "A pressable plate moves into its shade: 2px on hover with the shade shortening to match, all the way on press with the shade gone. Cards do not move.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep yellow for the primary action and prices (The One Yellow Rule).",
+      "**Do** add colours only as `:root` tokens and reference them by name.",
+      "**Do** use solid offset shades, in `brand` on light surfaces and `brand-deep` on blue.",
+      "**Do** keep the 4px radius and choose border weight from the existing steps.",
+      "**Do** offer call or text as the next step, with the number written out and unbroken.",
+      "**Do** keep focus visible on every surface with the white outline and dark halo.",
+      "**Do** keep motion CSS only, under 300ms, ease-out, and off under reduced motion.",
+      "**Do** show real work large and framed."
+    ],
+    "donts": [
+      "**Don't** blur a shadow or add a gradient surface; depth here is flat paint.",
+      "**Don't** introduce a second accent colour.",
+      "**Don't** set paragraphs or navigation in the display or script face.",
+      "**Don't** put a small label or script line above section headings.",
+      "**Don't** add a contact form.",
+      "**Don't** show testimonials, quotes or claims that cannot be shown to be real.",
+      "**Don't** reuse this look as the default for a client's site."
+    ]
+  }
+}
