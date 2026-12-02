@@ -4,7 +4,7 @@ There are three ways to change this website. Almost always you want the first.
 
 | | Who it is for | How |
 |---|---|---|
-| **The website editor** | Anyone | Go to **jonesuncommon.com/edit/**, sign in with GitHub, click the words or pictures you want to change, press **Publish**. |
+| **The website editor** | Anyone | Go to **jonesuncommon.com/edit/**, sign in with your email, click the words or pictures you want to change, press **Publish**. |
 | **The advanced editor** | Anyone, for the odd setting the first one doesn't show | **jonesuncommon.com/admin/** - a form for every setting. Same sign-in. |
 | **The files** | Someone comfortable with a text editor | Edit the files in this folder and push to GitHub. |
 
