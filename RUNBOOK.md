@@ -173,9 +173,11 @@ Same rules as every site built on this stack:
 
 ## Pending tasks
 
-- **Prices** - the site shows one figure, the starting price in the home page
-  cost question ($199 a month, no money down, 12-month minimum). Keep it in
-  step with `ops/design/offering-and-pricing.md`.
+- **Prices** - keep these in step with `ops/design/offering-and-pricing.md`:
+  home page questions ($199 a month no money down, $99 a year hosting only,
+  $50 an hour and $99 a page for extra changes) and the services page ($1,500
+  build or $125 a month for 12 months, $99 a year hosting only, $50 an hour,
+  $99 a page). One client's special price never goes on the site.
 - **Headshot** — the About section on the home page is a text-only `prose`
   block on purpose, because a `split` block with an empty `image:` renders a
   broken image. Once there's a real photo: change that block's type to
